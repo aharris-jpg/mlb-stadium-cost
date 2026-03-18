@@ -1,0 +1,278 @@
+<!-- ===================== MLB Family Cost Index 2026 — Full Dataset ===================== -->
+<section class="an-family-cost-raw" role="region" aria-labelledby="an-family-title"
+style="max-width:980px;margin:18px auto;font:14px/1.35 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+color:#1b1d23;background:#ffffff;border:1px solid #E7E2D8;border-radius:14px;
+box-shadow:0 1px 2px rgba(0,0,0,.04),0 10px 22px rgba(54,66,94,.10);">
+
+<style>
+section.an-family-cost-raw,
+section.an-family-cost-raw *{
+  box-sizing:border-box;
+  font-family:inherit;
+}
+
+.an-family-cost-raw{
+  --muted:#6F7682;
+  --border:#E7E2D8;
+  --ink:#24324A;
+  --gold:#B6842D;
+  --gold-soft:rgba(182,132,45,.14);
+  --bg-alt:rgba(36,50,74,.03);
+  --hover:rgba(182,132,45,.08);
+}
+
+.an-family-cost-raw .head{
+  padding:14px 16px;
+  border-bottom:1px solid var(--border);
+  background:linear-gradient(120deg,#24324A,#B6842D);
+  border-radius:14px 14px 0 0;
+  color:#fff;
+}
+
+.an-family-cost-raw .title{
+  margin:0 0 4px;
+  font-size:18px;
+  font-weight:900;
+  line-height:1.2;
+}
+
+.an-family-cost-raw .sub{
+  margin:0;
+  font-size:12px;
+  opacity:.96;
+  line-height:1.45;
+}
+
+.an-family-cost-raw .sub-note{
+  margin:6px 0 0;
+  font-size:11px;
+  opacity:.9;
+  line-height:1.4;
+}
+
+.an-family-cost-raw .wrap{
+  padding:12px;
+}
+
+.an-family-cost-raw .scroller{
+  overflow:auto;
+  -webkit-overflow-scrolling:touch;
+  max-height:72vh;
+  border:1px solid var(--border);
+  border-radius:12px;
+  background:#fff;
+}
+
+.an-family-cost-raw table{
+  width:100%;
+  border-collapse:separate;
+  border-spacing:0;
+  min-width:1280px;
+}
+
+.an-family-cost-raw thead th{
+  position:sticky;
+  top:0;
+  z-index:2;
+  background:#FFFDF9;
+  border-bottom:1px solid var(--border);
+  padding:10px;
+  font-size:12px;
+  text-align:left;
+  white-space:nowrap;
+  font-weight:800;
+  color:var(--ink);
+}
+
+.an-family-cost-raw tbody td{
+  padding:9px 10px;
+  border-bottom:1px solid var(--border);
+  font-size:13px;
+  font-variant-numeric:tabular-nums;
+  white-space:nowrap;
+  vertical-align:middle;
+}
+
+.an-family-cost-raw tbody tr:nth-child(even){
+  background:var(--bg-alt);
+}
+
+.an-family-cost-raw tbody tr.top5{
+  background:var(--gold-soft);
+  box-shadow:inset 4px 0 0 var(--gold);
+}
+
+.an-family-cost-raw tbody tr:hover{
+  background:var(--hover);
+}
+
+.an-family-cost-raw .rank{
+  font-weight:900;
+  color:var(--ink);
+  min-width:36px;
+}
+
+.an-family-cost-raw .team-cell{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  min-width:210px;
+}
+
+.an-family-cost-raw .team-logo{
+  width:20px;
+  height:20px;
+  object-fit:contain;
+  flex:0 0 20px;
+}
+
+.an-family-cost-raw .team{
+  font-weight:800;
+  color:var(--ink);
+}
+
+.an-family-cost-raw .money{
+  color:var(--ink);
+  font-weight:700;
+}
+
+.an-family-cost-raw .total{
+  color:var(--ink);
+  font-weight:900;
+}
+
+.an-family-cost-raw .footer{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:10px;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.an-family-cost-raw .footer-note{
+  font-size:11px;
+  color:var(--muted);
+  line-height:1.45;
+}
+
+.an-family-cost-raw .footer img{
+  height:30px;
+  width:auto;
+  display:block;
+}
+
+@media (max-width:900px){
+  .an-family-cost-raw table{
+    min-width:1180px;
+  }
+
+  .an-family-cost-raw .title{
+    font-size:17px;
+  }
+}
+
+@media (max-width:640px){
+  .an-family-cost-raw{
+    margin:12px auto;
+    border-radius:10px;
+  }
+
+  .an-family-cost-raw .head{
+    padding:12px;
+    border-radius:10px 10px 0 0;
+  }
+
+  .an-family-cost-raw .title{
+    font-size:16px;
+  }
+
+  .an-family-cost-raw .sub{
+    font-size:11px;
+  }
+
+  .an-family-cost-raw .sub-note{
+    font-size:10px;
+  }
+
+  .an-family-cost-raw table{
+    min-width:1120px;
+  }
+
+  .an-family-cost-raw .team-logo{
+    width:18px;
+    height:18px;
+    flex-basis:18px;
+  }
+
+  .an-family-cost-raw .footer img{
+    height:26px;
+  }
+}
+</style>
+
+<div class="head">
+  <h3 class="title" id="an-family-title">MLB Family Cost Index 2026 — Full Dataset</h3>
+  <p class="sub">Action Network ranked all 30 MLB teams by the total cost of attending a 2026 game for a family of four — including tickets, food, drinks, and parking.</p>
+  <p class="sub-note">The five most affordable teams are highlighted.</p>
+</div>
+
+<div class="wrap">
+  <div class="scroller">
+    <table>
+      <thead>
+        <tr>
+          <th>Rank</th>
+          <th>Team</th>
+          <th>Total Family Cost</th>
+          <th>Stadium</th>
+          <th>Avg Ticket</th>
+          <th>4 Tickets</th>
+          <th>4 Hot Dogs</th>
+          <th>2 Sodas</th>
+          <th>2 Beers</th>
+          <th>Parking</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr class="top5"><td class="rank">1</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/mia.png" alt="Miami Marlins logo"><span class="team">Miami Marlins</span></div></td><td class="total">$165.16</td><td>loanDepot park</td><td class="money">$28.97</td><td class="money">$115.88</td><td class="money">$16.00</td><td class="money">$8.00</td><td class="money">$10.28</td><td class="money">$15.00</td></tr>
+        <tr class="top5"><td class="rank">2</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/det.png" alt="Detroit Tigers logo"><span class="team">Detroit Tigers</span></div></td><td class="total">$177.51</td><td>Comerica Park</td><td class="money">$33.01</td><td class="money">$132.04</td><td class="money">$12.00</td><td class="money">$6.00</td><td class="money">$11.94</td><td class="money">$15.53</td></tr>
+        <tr class="top5"><td class="rank">3</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/kc.png" alt="Kansas City Royals logo"><span class="team">Kansas City Royals</span></div></td><td class="total">$196.40</td><td>Kauffman Stadium</td><td class="money">$36.10</td><td class="money">$144.40</td><td class="money">$16.00</td><td class="money">$6.00</td><td class="money">$10.00</td><td class="money">$20.00</td></tr>
+        <tr class="top5"><td class="rank">4</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/ari.png" alt="Arizona Diamondbacks logo"><span class="team">Arizona Diamondbacks</span></div></td><td class="total">$212.18</td><td>Chase Field</td><td class="money">$42.23</td><td class="money">$168.92</td><td class="money">$12.00</td><td class="money">$6.00</td><td class="money">$10.26</td><td class="money">$15.00</td></tr>
+        <tr class="top5"><td class="rank">5</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/laa.png" alt="Los Angeles Angels logo"><span class="team">Los Angeles Angels</span></div></td><td class="total">$229.72</td><td>Angel Stadium</td><td class="money">$40.69</td><td class="money">$162.76</td><td class="money">$26.34</td><td class="money">$11.50</td><td class="money">$9.12</td><td class="money">$20.00</td></tr>
+        <tr><td class="rank">6</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/atl.png" alt="Atlanta Braves logo"><span class="team">Atlanta Braves</span></div></td><td class="total">$242.44</td><td>Truist Park</td><td class="money">$42.57</td><td class="money">$170.28</td><td class="money">$16.40</td><td class="money">$13.00</td><td class="money">$10.26</td><td class="money">$32.50</td></tr>
+        <tr><td class="rank">7</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/mil.png" alt="Milwaukee Brewers logo"><span class="team">Milwaukee Brewers</span></div></td><td class="total">$244.10</td><td>American Family Field</td><td class="money">$43.79</td><td class="money">$175.16</td><td class="money">$16.22</td><td class="money">$8.00</td><td class="money">$19.72</td><td class="money">$25.00</td></tr>
+        <tr><td class="rank">8</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/stl.png" alt="St. Louis Cardinals logo"><span class="team">St. Louis Cardinals</span></div></td><td class="total">$244.15</td><td>Busch Stadium</td><td class="money">$38.85</td><td class="money">$155.40</td><td class="money">$26.50</td><td class="money">$24.00</td><td class="money">$16.00</td><td class="money">$22.25</td></tr>
+        <tr><td class="rank">9</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/chw.png" alt="Chicago White Sox logo"><span class="team">Chicago White Sox</span></div></td><td class="total">$255.01</td><td>Guaranteed Rate Field</td><td class="money">$44.06</td><td class="money">$176.24</td><td class="money">$20.98</td><td class="money">$14.00</td><td class="money">$21.29</td><td class="money">$22.50</td></tr>
+        <tr><td class="rank">10</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/cin.png" alt="Cincinnati Reds logo"><span class="team">Cincinnati Reds</span></div></td><td class="total">$257.91</td><td>Great American Ball Park</td><td class="money">$40.42</td><td class="money">$161.68</td><td class="money">$25.50</td><td class="money">$15.40</td><td class="money">$15.40</td><td class="money">$39.93</td></tr>
+        <tr><td class="rank">11</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/cle.png" alt="Cleveland Guardians logo"><span class="team">Cleveland Guardians</span></div></td><td class="total">$260.80</td><td>Progressive Field</td><td class="money">$51.45</td><td class="money">$205.80</td><td class="money">$19.00</td><td class="money">$6.00</td><td class="money">$10.00</td><td class="money">$20.00</td></tr>
+        <tr><td class="rank">12</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/sea.png" alt="Seattle Mariners logo"><span class="team">Seattle Mariners</span></div></td><td class="total">$278.64</td><td>T-Mobile Park</td><td class="money">$46.66</td><td class="money">$186.64</td><td class="money">$20.00</td><td class="money">$9.00</td><td class="money">$13.00</td><td class="money">$50.00</td></tr>
+        <tr><td class="rank">13</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/sd.png" alt="San Diego Padres logo"><span class="team">San Diego Padres</span></div></td><td class="total">$286.92</td><td>Petco Park</td><td class="money">$47.88</td><td class="money">$191.52</td><td class="money">$29.04</td><td class="money">$11.58</td><td class="money">$17.28</td><td class="money">$37.50</td></tr>
+        <tr><td class="rank">14</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/bal.png" alt="Baltimore Orioles logo"><span class="team">Baltimore Orioles</span></div></td><td class="total">$287.84</td><td>Oriole Park at Camden Yards</td><td class="money">$45.72</td><td class="money">$182.88</td><td class="money">$16.48</td><td class="money">$15.00</td><td class="money">$15.98</td><td class="money">$57.50</td></tr>
+        <tr><td class="rank">15</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/tb.png" alt="Tampa Bay Rays logo"><span class="team">Tampa Bay Rays</span></div></td><td class="total">$290.32</td><td>George M. Steinbrenner Field</td><td class="money">$53.33</td><td class="money">$213.32</td><td class="money">$22.00</td><td class="money">$8.00</td><td class="money">$12.00</td><td class="money">$35.00</td></tr>
+        <tr><td class="rank">16</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/tex.png" alt="Texas Rangers logo"><span class="team">Texas Rangers</span></div></td><td class="total">$298.82</td><td>Globe Life Field</td><td class="money">$57.59</td><td class="money">$230.36</td><td class="money">$23.96</td><td class="money">$10.00</td><td class="money">$19.50</td><td class="money">$15.00</td></tr>
+        <tr><td class="rank">17</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/wsh.png" alt="Washington Nationals logo"><span class="team">Washington Nationals</span></div></td><td class="total">$314.34</td><td>Nationals Park</td><td class="money">$61.17</td><td class="money">$244.68</td><td class="money">$23.16</td><td class="money">$10.00</td><td class="money">$16.50</td><td class="money">$20.00</td></tr>
+        <tr><td class="rank">18</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/min.png" alt="Minnesota Twins logo"><span class="team">Minnesota Twins</span></div></td><td class="total">$315.48</td><td>Target Field</td><td class="money">$59.87</td><td class="money">$239.48</td><td class="money">$18.00</td><td class="money">$11.00</td><td class="money">$17.00</td><td class="money">$30.00</td></tr>
+        <tr><td class="rank">19</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/tor.png" alt="Toronto Blue Jays logo"><span class="team">Toronto Blue Jays</span></div></td><td class="total">$318.02</td><td>Rogers Centre</td><td class="money">$57.64</td><td class="money">$230.56</td><td class="money">$24.84</td><td class="money">$11.36</td><td class="money">$21.26</td><td class="money">$30.00</td></tr>
+        <tr><td class="rank">20</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/phi.png" alt="Philadelphia Phillies logo"><span class="team">Philadelphia Phillies</span></div></td><td class="total">$337.90</td><td>Citizens Bank Park</td><td class="money">$68.09</td><td class="money">$272.36</td><td class="money">$17.56</td><td class="money">$9.98</td><td class="money">$18.00</td><td class="money">$20.00</td></tr>
+        <tr><td class="rank">21</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/hou.png" alt="Houston Astros logo"><span class="team">Houston Astros</span></div></td><td class="total">$340.60</td><td>Daikin Park</td><td class="money">$69.40</td><td class="money">$277.60</td><td class="money">$20.00</td><td class="money">$14.00</td><td class="money">$9.00</td><td class="money">$20.00</td></tr>
+        <tr><td class="rank">22</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/col.png" alt="Colorado Rockies logo"><span class="team">Colorado Rockies</span></div></td><td class="total">$352.52</td><td>Coors Field</td><td class="money">$72.10</td><td class="money">$288.40</td><td class="money">$28.38</td><td class="money">$6.16</td><td class="money">$6.58</td><td class="money">$23.00</td></tr>
+        <tr><td class="rank">23</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/sf.png" alt="San Francisco Giants logo"><span class="team">San Francisco Giants</span></div></td><td class="total">$374.30</td><td>Oracle Park</td><td class="money">$75.07</td><td class="money">$300.28</td><td class="money">$24.52</td><td class="money">$13.00</td><td class="money">$16.50</td><td class="money">$20.00</td></tr>
+        <tr><td class="rank">24</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/nym.png" alt="New York Mets logo"><span class="team">New York Mets</span></div></td><td class="total">$399.08</td><td>Citi Field</td><td class="money">$73.76</td><td class="money">$295.04</td><td class="money">$27.96</td><td class="money">$13.60</td><td class="money">$22.48</td><td class="money">$40.00</td></tr>
+        <tr><td class="rank">25</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/nyy.png" alt="New York Yankees logo"><span class="team">New York Yankees</span></div></td><td class="total">$401.50</td><td>Yankee Stadium</td><td class="money">$77.95</td><td class="money">$311.80</td><td class="money">$26.72</td><td class="money">$11.98</td><td class="money">$16.00</td><td class="money">$35.00</td></tr>
+        <tr><td class="rank">26</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/pit.png" alt="Pittsburgh Pirates logo"><span class="team">Pittsburgh Pirates</span></div></td><td class="total">$426.33</td><td>PNC Park</td><td class="money">$85.55</td><td class="money">$342.20</td><td class="money">$19.88</td><td class="money">$13.00</td><td class="money">$23.75</td><td class="money">$27.50</td></tr>
+        <tr><td class="rank">27</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/bos.png" alt="Boston Red Sox logo"><span class="team">Boston Red Sox</span></div></td><td class="total">$464.36</td><td>Fenway Park</td><td class="money">$90.11</td><td class="money">$360.44</td><td class="money">$12.84</td><td class="money">$12.00</td><td class="money">$21.58</td><td class="money">$57.50</td></tr>
+        <tr><td class="rank">28</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/oak.png" alt="Athletics logo"><span class="team">Athletics</span></div></td><td class="total">$471.80</td><td>Sutter Health Park</td><td class="money">$95.20</td><td class="money">$380.80</td><td class="money">$28.00</td><td class="money">$16.00</td><td class="money">$32.00</td><td class="money">$15.00</td></tr>
+        <tr><td class="rank">29</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/lad.png" alt="Los Angeles Dodgers logo"><span class="team">Los Angeles Dodgers</span></div></td><td class="total">$503.14</td><td>Dodger Stadium</td><td class="money">$100.58</td><td class="money">$402.32</td><td class="money">$31.96</td><td class="money">$13.36</td><td class="money">$20.00</td><td class="money">$35.50</td></tr>
+        <tr><td class="rank">30</td><td><div class="team-cell"><img class="team-logo" src="https://a.espncdn.com/i/teamlogos/mlb/500/chc.png" alt="Chicago Cubs logo"><span class="team">Chicago Cubs</span></div></td><td class="total">$570.16</td><td>Wrigley Field</td><td class="money">$116.68</td><td class="money">$466.72</td><td class="money">$35.96</td><td class="money">$15.00</td><td class="money">$25.98</td><td class="money">$26.50</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="footer">
+    <div class="footer-note">The five cheapest teams are highlighted. All figures are in USD and reflect the most recent publicly available 2026 pricing used in Action Network’s analysis.</div>
+    <img src="https://i.postimg.cc/ZnFNRx8n/download.png" alt="Action Network logo">
+  </div>
+</div>
+</section>
